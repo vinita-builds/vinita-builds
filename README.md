@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**vinita-builds/vinita-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vinita! 👋
 
-Here are some ideas to get you started:
+🎓 B.Sc. Information Technology Student  
+💻 Aspiring Software Developer  
+🌱 Learning, building and improving my coding skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+- **Languages:** Java, Python, C#
+- **Web:** HTML, CSS, JavaScript (Basics)
+- **Databases:** SQL, MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code, Android Studio
+
+## 🚀 Featured Project
+
+### InterviewAce – Android Mock Interview Practice App
+
+- Developed using Java, XML and SQLite.
+- Provides interview question practice.
+- Includes feedback, scoring and progress tracking.
+
+## 🎯 Areas of Interest
+
+- Software Development
+- Backend Development
+- Android Development
+- Full Stack Development
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/vinita-vashenikar/)
+
+---
+
+⭐ Thanks for visiting my profile!
