@@ -30,7 +30,7 @@
 ## 🤝 Connect With Me
 
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/vinita-vashenikar/)
-
+- Portfolio: [My Portfolio](https://vinita-builds.github.io/)
 ---
 
 ⭐ Thanks for visiting my profile!
